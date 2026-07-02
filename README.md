@@ -1,5 +1,7 @@
 # elegantfryzjer.pl tooling
 
+[![Lint Python](https://github.com/byrdykevich-max/elegant-fryzjer-tools/actions/workflows/lint-python.yml/badge.svg)](https://github.com/byrdykevich-max/elegant-fryzjer-tools/actions/workflows/lint-python.yml)
+
 Small, dependency-free utility scripts for working on the **elegant-fryzjer**
 WordPress site on this OCI VM (no node/npm/pip — pure Python stdlib).
 
