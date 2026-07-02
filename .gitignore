@@ -1,0 +1,10 @@
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+
+# Captured output (screenshots are generated, not source)
+*.png
+*.jpg
+*.jpeg
+__pycache__/
