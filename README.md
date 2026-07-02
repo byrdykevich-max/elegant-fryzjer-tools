@@ -1,6 +1,7 @@
 # elegantfryzjer.pl tooling
 
 [![Lint Python](https://github.com/byrdykevich-max/elegant-fryzjer-tools/actions/workflows/lint-python.yml/badge.svg)](https://github.com/byrdykevich-max/elegant-fryzjer-tools/actions/workflows/lint-python.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Small, dependency-free utility scripts for working on the **elegant-fryzjer**
 WordPress site on this OCI VM (no node/npm/pip — pure Python stdlib).
@@ -25,3 +26,7 @@ All use `--host-resolver-rules="MAP elegantfryzjer.pl 127.0.0.1"` +
 `--force-device-scale-factor=2` for retina output.
 
 Requires: `chromium-browser` installed (`sudo dnf install -y chromium`).
+
+## License
+
+Released under the [MIT License](LICENSE).
